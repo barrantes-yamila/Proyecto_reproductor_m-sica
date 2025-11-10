@@ -1,0 +1,6 @@
+C:\Users\Victus\source\repos\Proyecto_final\Detallitos\bin\Debug\Detallitos.dll
+C:\Users\Victus\source\repos\Proyecto_final\Detallitos\bin\Debug\Detallitos.pdb
+C:\Users\Victus\source\repos\Proyecto_final\Detallitos\obj\Debug\Detallitos.csproj.AssemblyReference.cache
+C:\Users\Victus\source\repos\Proyecto_final\Detallitos\obj\Debug\Detallitos.csproj.CoreCompileInputs.cache
+C:\Users\Victus\source\repos\Proyecto_final\Detallitos\obj\Debug\Detallitos.dll
+C:\Users\Victus\source\repos\Proyecto_final\Detallitos\obj\Debug\Detallitos.pdb

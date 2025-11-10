@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Reproductor_musica", "Reproductor_musica\Reproductor_musica.csproj", "{B2AD67CD-FA30-4914-AC9D-344DEE38E949}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Detallitos", "Detallitos\Detallitos.csproj", "{839B9AAE-BE0A-42ED-9EA0-AAAD5112202B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B2AD67CD-FA30-4914-AC9D-344DEE38E949}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2AD67CD-FA30-4914-AC9D-344DEE38E949}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2AD67CD-FA30-4914-AC9D-344DEE38E949}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2AD67CD-FA30-4914-AC9D-344DEE38E949}.Release|Any CPU.Build.0 = Release|Any CPU
+		{839B9AAE-BE0A-42ED-9EA0-AAAD5112202B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{839B9AAE-BE0A-42ED-9EA0-AAAD5112202B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{839B9AAE-BE0A-42ED-9EA0-AAAD5112202B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{839B9AAE-BE0A-42ED-9EA0-AAAD5112202B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20157278-C112-4D6B-AE7D-A71A4E3E4C72}
+	EndGlobalSection
+EndGlobal
